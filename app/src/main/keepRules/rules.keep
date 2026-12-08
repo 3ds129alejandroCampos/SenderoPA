@@ -1,0 +1,12 @@
+# Keep DTO models for Gson serialization/deserialization
+-keep class com.cta.pdrc.sendero.data.model.** { *; }
+
+# Keep Retrofit service interfaces
+-keep,allowobfuscation,allowshrinking interface retrofit2.Call
+-keep,allowobfuscation,allowshrinking class retrofit2.Response
+-keep,allowobfuscation,allowshrinking class kotlin.coroutines.Continuation
+-keep interface com.cta.pdrc.sendero.data.remote.ApiService { *; }
+
+# Keep Gson generic type signatures
+-keepattributes Signature
+-keepattributes *Annotation*
